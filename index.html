@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bishoy Khier — Robotics &amp; Software</title>
+<meta name="description" content="Bishoy Khier is a robotics engineering student in Cairo. Vision-driven robots — a 5-DOF hand that copies your fingers, an animatronic head that copies your face — and the software around them.">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:title" content="Bishoy Khier — Robotics &amp; Software">
+<meta property="og:description" content="Vision-driven robots and the software that runs them.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<canvas class="field" id="field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__top">
+    <span class="preloader__name">Bishoy Khier</span>
+    <span class="preloader__role">Robotics &amp; Software</span>
+  </div>
+  <div class="preloader__bottom">
+    <span class="preloader__count" id="preloader-count">000</span>
+    <span class="preloader__bar"><span id="preloader-bar"></span></span>
+  </div>
+</div>
+
+<header class="head" id="head">
+  <a class="head__mark" href="#top" aria-label="Bishoy Khier, back to top">
+    <span class="head__dot" aria-hidden="true"></span>
+    <span>Bishoy Khier</span>
+  </a>
+  <nav class="head__nav" aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="head__out" href="https://github.com/Bishoykhier" target="_blank" rel="noopener">GitHub<span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="eyebrow hero__eyebrow">
+      <span>Robotics System Programming</span>
+      <span>Helwan National University</span>
+    </p>
+
+    <h1 class="hero__title" id="hero-title">
+      <span class="mask"><span class="mask__in">Robots that</span></span>
+      <span class="mask"><span class="mask__in">mirror people.</span></span>
+    </h1>
+
+    <p class="hero__lead">
+      I'm Bishoy Khier, an engineering student in Cairo. I build vision-driven
+      machines — a 5-DOF hand that copies your fingers, an animatronic head that
+      copies your face — and the software that runs them.
+    </p>
+
+    <div class="hero__actions">
+      <a class="btn" href="#work">
+        <span>See the work</span>
+        <span class="btn__arrow" aria-hidden="true">↓</span>
+      </a>
+      <a class="link-underline" href="https://github.com/Bishoykhier" target="_blank" rel="noopener">
+        github.com/Bishoykhier <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+    <div class="hero__foot">
+      <span class="hero__scroll" aria-hidden="true"><span></span>scroll</span>
+      <span class="hero__count">06 projects</span>
+      <span class="hero__stack">Python · Simulink · Raspberry Pi · Django</span>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>MediaPipe</span><span>Simulink / Simscape</span><span>Raspberry Pi 5</span><span>Django REST</span><span>Next.js</span><span>FastAPI</span><span>ESP32</span><span>Flutter</span><span>scikit-learn</span><span>Keras</span><span>OpenCV</span><span>Docker</span>
+      <span>MediaPipe</span><span>Simulink / Simscape</span><span>Raspberry Pi 5</span><span>Django REST</span><span>Next.js</span><span>FastAPI</span><span>ESP32</span><span>Flutter</span><span>scikit-learn</span><span>Keras</span><span>OpenCV</span><span>Docker</span>
+    </div>
+  </div>
+
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="sec-head reveal">
+      <p class="eyebrow"><span>01</span><span>Work</span></p>
+      <h2 class="sec-title" id="work-title">Selected work</h2>
+      <p class="sec-note">Six projects, all public on GitHub. Every one of them ends with something physical moving, or a real record coming back.</p>
+    </div>
+
+    <div class="projs" id="projs">
+
+      <article class="proj reveal" data-preview="01" data-hue="18">
+        <a class="proj__link" href="https://github.com/Bishoykhier/robotic-hand-gesture-emulator" target="_blank" rel="noopener">
+          <span class="proj__idx">01</span>
+          <div class="proj__body">
+            <h3 class="proj__title">Robotic hand gesture emulator</h3>
+            <p class="proj__desc">A 5-DOF robotic hand that copies my fingers in real time. A webcam tracks 21 hand landmarks, Python turns them into five finger angles, a Simulink/Simscape model filters them and animates a virtual hand, and a Raspberry Pi 5 drives five SG90 servos over GPIO, with Wi-Fi only carrying the UDP data from the tracker to the Pi.</p>
+            <ul class="tags">
+              <li>MediaPipe</li><li>OpenCV</li><li>Simulink / Simscape</li><li>Raspberry Pi 5</li><li>UDP</li>
+            </ul>
+          </div>
+          <span class="proj__meta"><span>2026</span><span>Hardware + vision</span></span>
+          <span class="proj__arrow" aria-hidden="true">↗</span>
+        </a>
+      </article>
+
+      <article class="proj reveal" data-preview="02" data-hue="286">
+        <a class="proj__link" href="https://github.com/Bishoykhier/robotic-facial-expression-emulator" target="_blank" rel="noopener">
+          <span class="proj__idx">02</span>
+          <div class="proj__body">
+            <h3 class="proj__title">Robotic facial expression emulator</h3>
+            <p class="proj__desc">An animatronic head that copies your face. MediaPipe's Face Landmarker maps a face onto ten servo channels; the same commands drive a 3D-printed head through an ESP32, an Arduino Uno and a PCA9685, and move a Simulink/Simscape twin on screen, so the screen and the head stay together. A Flutter app puts the camera in your hand.</p>
+            <ul class="tags">
+              <li>Face Landmarker</li><li>Simulink / Simscape</li><li>ESP32</li><li>PCA9685</li><li>Flutter</li>
+            </ul>
+          </div>
+          <span class="proj__meta"><span>2026</span><span>Hardware + app</span></span>
+          <span class="proj__arrow" aria-hidden="true">↗</span>
+        </a>
+      </article>
+
+      <article class="proj reveal" data-preview="03" data-hue="205">
+        <a class="proj__link" href="https://github.com/Bishoykhier/church-system" target="_blank" rel="noopener">
+          <span class="proj__idx">03</span>
+          <div class="proj__body">
+            <h3 class="proj__title">Orthodox church system</h3>
+            <p class="proj__desc">A management system for an Orthodox church: a Django REST API and a Next.js web app covering member records, join requests, posts, weekly schedules and bilingual Bible reading in Arabic Van Dyke and KJV. Roles, an audit log and translation are built in from the start.</p>
+            <ul class="tags">
+              <li>Django REST</li><li>Next.js</li><li>TypeScript</li><li>Docker</li><li>i18n</li>
+            </ul>
+          </div>
+          <span class="proj__meta"><span>2026</span><span>Full stack</span></span>
+          <span class="proj__arrow" aria-hidden="true">↗</span>
+        </a>
+      </article>
+
+      <article class="proj reveal" data-preview="04" data-hue="45">
+        <a class="proj__link" href="https://github.com/Bishoykhier/is_project__predict_student" target="_blank" rel="noopener">
+          <span class="proj__idx">04</span>
+          <div class="proj__body">
+            <h3 class="proj__title">Student outcome predictor</h3>
+            <p class="proj__desc">Dropout, Enrolled or Graduate, predicted from a student's enrolment record and first-year results. A notebook compares seven models on the UCI dataset; the SVM with an RBF kernel won at about 75% on the three-class problem, and a Streamlit app serves it.</p>
+            <ul class="tags">
+              <li>scikit-learn</li><li>SVM</li><li>pandas</li><li>Streamlit</li>
+            </ul>
+          </div>
+          <span class="proj__meta"><span>2026</span><span>Machine learning</span></span>
+          <span class="proj__arrow" aria-hidden="true">↗</span>
+        </a>
+      </article>
+
+      <article class="proj reveal" data-preview="05" data-hue="150">
+        <a class="proj__link" href="https://github.com/Bishoykhier/student-advisory-api" target="_blank" rel="noopener">
+          <span class="proj__idx">05</span>
+          <div class="proj__body">
+            <h3 class="proj__title">Student advisory API</h3>
+            <p class="proj__desc">The same SVM, wrapped in a service. One POST to <code>/predict</code> with fifteen numbers from a student record returns the predicted outcome and the probability of each class, with Swagger docs generated at <code>/docs</code>.</p>
+            <ul class="tags">
+              <li>FastAPI</li><li>scikit-learn</li><li>REST</li>
+            </ul>
+          </div>
+          <span class="proj__meta"><span>2026</span><span>Service</span></span>
+          <span class="proj__arrow" aria-hidden="true">↗</span>
+        </a>
+      </article>
+
+      <article class="proj reveal" data-preview="06" data-hue="330">
+        <a class="proj__link" href="https://github.com/Bishoykhier/face_mask_detection" target="_blank" rel="noopener">
+          <span class="proj__idx">06</span>
+          <div class="proj__body">
+            <h3 class="proj__title">Face mask detection</h3>
+            <p class="proj__desc">A small Streamlit app that classifies an uploaded photo as Mask or No Mask. A Keras CNN takes a 224×224 crop and returns one score; the label and its confidence are shown under the image.</p>
+            <ul class="tags">
+              <li>Keras</li><li>CNN</li><li>Streamlit</li>
+            </ul>
+          </div>
+          <span class="proj__meta"><span>2025</span><span>Computer vision</span></span>
+          <span class="proj__arrow" aria-hidden="true">↗</span>
+        </a>
+      </article>
+
+    </div>
+
+    <div class="work__all reveal">
+      <a class="btn btn--ghost" href="https://github.com/Bishoykhier?tab=repositories" target="_blank" rel="noopener">
+        <span>All repositories</span>
+        <span class="btn__arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="about__grid">
+      <div class="about__left">
+        <div class="sec-head reveal">
+          <p class="eyebrow"><span>02</span><span>About</span></p>
+          <h2 class="sec-title" id="about-title">How I build</h2>
+        </div>
+        <div class="about__facts reveal">
+          <dl>
+            <div><dt>Studying</dt><dd>Robotics System Programming<br>Helwan National University</dd></div>
+            <div><dt>Graduating</dt><dd>2026</dd></div>
+            <div><dt>Based in</dt><dd>Cairo, Egypt</dd></div>
+            <div><dt>Working in</dt><dd>Python, TypeScript, MATLAB</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="about__right">
+        <p class="about__lede reveal">Most of what I build starts the same way: a camera, a model, and a physical thing that has to move correctly.</p>
+
+        <p class="reveal">I'm in my final year of Robotics System Programming at Helwan National University. The hand and the head are course work, but they're the honest version of how I like to work — vision in, angles out, and something on a bench that either does what it should or doesn't.</p>
+
+        <p class="reveal">I simulate before I solder. Both robots run a Simulink/Simscape twin fed the same angles that go to the servos, through the firmware's own motion model, so the screen and the hardware can't drift apart. When something looks wrong on screen it usually is wrong on the bench too.</p>
+
+        <p class="reveal">On the software side I work in Python and TypeScript: Django REST and FastAPI for services, Next.js for interfaces, Flutter when the camera needs to be in someone's hand.</p>
+
+        <div class="stack reveal">
+          <h3 class="mini-title">Tools I reach for</h3>
+          <ul class="stack__list">
+            <li>Python</li><li>TypeScript</li><li>Dart</li><li>MATLAB</li>
+            <li>MediaPipe</li><li>OpenCV</li><li>scikit-learn</li><li>Keras</li>
+            <li>Django REST</li><li>FastAPI</li><li>Next.js</li><li>Flutter</li>
+            <li>Simulink / Simscape</li><li>Raspberry Pi</li><li>ESP32 · Arduino</li><li>Docker</li>
+          </ul>
+        </div>
+
+        <div class="timeline reveal">
+          <h3 class="mini-title">A short history</h3>
+          <ol class="timeline__list">
+            <li><span class="timeline__year">2024</span><span>First portfolio page, plain HTML and CSS, no JavaScript.</span></li>
+            <li><span class="timeline__year">2025</span><span>Face mask detection — a Keras CNN served in Streamlit.</span></li>
+            <li><span class="timeline__year">2026</span><span>Student outcome prediction, then a FastAPI service around the same model.</span></li>
+            <li><span class="timeline__year">2026</span><span>Orthodox church system — Django REST API and Next.js app.</span></li>
+            <li><span class="timeline__year">2026</span><span>5-DOF robotic hand and animatronic head, with Simulink/Simscape twins.</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="sec-head reveal">
+      <p class="eyebrow"><span>03</span><span>Contact</span></p>
+      <h2 class="sec-title" id="contact-title">Say hello</h2>
+    </div>
+
+    <a class="contact__mail reveal" href="mailto:bishoykhier2003@gmail.com">bishoykhier2003@gmail.com</a>
+
+    <div class="contact__rows">
+      <a class="contact__row reveal" href="tel:+201097007402">
+        <span class="contact__k">Phone</span>
+        <span class="contact__v">+20 109 700 7402</span>
+        <span class="contact__a" aria-hidden="true">↗</span>
+      </a>
+      <a class="contact__row reveal" href="https://github.com/Bishoykhier" target="_blank" rel="noopener">
+        <span class="contact__k">GitHub</span>
+        <span class="contact__v">Bishoykhier</span>
+        <span class="contact__a" aria-hidden="true">↗</span>
+      </a>
+      <div class="contact__row reveal">
+        <span class="contact__k">Where</span>
+        <span class="contact__v">Cairo, Egypt</span>
+        <span class="contact__a" aria-hidden="true">·</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© 2026 Bishoy Khier</span>
+  <span>Hand-built — HTML, CSS and a WebGL field. No frameworks, no build step.</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<div class="preview" id="preview" aria-hidden="true">
+  <div class="preview__inner">
+    <span class="preview__num" id="preview-num">01</span>
+    <span class="preview__label" id="preview-label">Project</span>
+  </div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>
