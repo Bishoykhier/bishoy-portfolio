@@ -3,7 +3,7 @@
 A single static page: a WebGL hero that follows the pointer, scroll-driven reveals, and a
 project list that leads to the real repositories. No frameworks, no build step, no CDN.
 
-Total weight: **about 130 KB** (one HTML file, one stylesheet, one script, one SVG icon, one
+Total weight: **about 160 KB** (one HTML file, one stylesheet, one script, one SVG icon, one
 compressed portrait).
 
 ## Run it
@@ -51,7 +51,7 @@ There is nothing to build: what is in the folder is what gets served.
 
 ## Performance and accessibility
 
-- No fonts, no libraries: four requests, all local. The portrait is 96 KB and lazy-loaded.
+- No fonts, no libraries: four requests, all local. The portrait is 98 KB and lazy-loaded.
 - The canvas renders at `devicePixelRatio` capped to 1.6 (1.25 on phones), and skips drawing
   while the tab is hidden.
 - `prefers-reduced-motion: reduce` turns off the shader animation, the preloader count, the
