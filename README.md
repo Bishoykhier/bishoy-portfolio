@@ -3,7 +3,8 @@
 A single static page: a WebGL hero that follows the pointer, scroll-driven reveals, and a
 project list that leads to the real repositories. No frameworks, no build step, no CDN.
 
-Total weight: **about 40 KB** (one HTML file, one stylesheet, one script, one SVG icon).
+Total weight: **about 130 KB** (one HTML file, one stylesheet, one script, one SVG icon, one
+compressed portrait).
 
 ## Run it
 
@@ -32,6 +33,7 @@ There is nothing to build: what is in the folder is what gets served.
 | `assets/style.css` | All styling. Palette in `:root`, fluid type with `clamp()`, three breakpoints (980, 720, 420) |
 | `assets/main.js` | Preloader, the WebGL field, scroll reveals, custom cursor, hover preview, magnetic buttons, hero parallax |
 | `assets/favicon.svg` | The icon |
+| `assets/bishoy-khier.jpg` | The portrait in the About section: 800x1000, progressive JPEG, all metadata stripped |
 
 ## The motion
 
@@ -49,7 +51,7 @@ There is nothing to build: what is in the folder is what gets served.
 
 ## Performance and accessibility
 
-- No fonts, no images, no libraries: three requests, all local.
+- No fonts, no libraries: four requests, all local. The portrait is 96 KB and lazy-loaded.
 - The canvas renders at `devicePixelRatio` capped to 1.6 (1.25 on phones), and skips drawing
   while the tab is hidden.
 - `prefers-reduced-motion: reduce` turns off the shader animation, the preloader count, the
@@ -59,9 +61,10 @@ There is nothing to build: what is in the folder is what gets served.
 
 ## Content
 
-Every project, tag and year comes from the public repositories at
-github.com/Bishoykhier. The phone number and email address are the ones published in that
-account's own `portfolio` repository — check they are still current before publishing.
+The education, experience, projects and dates come from Bishoy's CV. Everything else comes
+from the public repositories at github.com/Bishoykhier. The phone number, email address and
+LinkedIn profile are the ones published on that CV — check they are still current before
+publishing.
 
 The visual direction is inspired by the motion on resn.co.nz (dark field, large light type,
 pointer-driven motion); none of its copy, branding or imagery is used.
